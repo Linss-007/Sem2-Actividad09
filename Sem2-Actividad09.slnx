@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="1. Control de temperatura/1. Control de temperatura.csproj" Id="88cbd39a-4ea7-4b2c-a050-250e055cdfca" />
+  <Project Path="10. Sistema de reservaciones/10. Sistema de reservaciones.csproj" Id="55cf1b09-0012-4e56-9e9f-25ee47f36723" />
+  <Project Path="2. Cuenta de ahorro/2. Cuenta de ahorro.csproj" Id="ef7e6ee6-6bca-4703-b0db-8fdc539a5b66" />
+  <Project Path="3. Control de inventario/3. Control de inventario.csproj" Id="d6f16885-af92-4560-b109-1ebcca22c729" />
+</Solution>
